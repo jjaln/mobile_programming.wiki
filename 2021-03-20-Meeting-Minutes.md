@@ -1,0 +1,1 @@
+Idea specialization. Prepare presentation.
